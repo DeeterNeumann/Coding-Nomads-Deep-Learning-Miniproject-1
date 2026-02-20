@@ -21,5 +21,5 @@ Kaggle Grandmaster Bojan Tunguz has some great advice on how to approach tabular
 
 \- [Interview with Kaggle GrandMaster, Data Scientist: Dr. Bojan Tunguz](https://medium.com/dsnet/interview-with-kaggle-grandmaster-dr-bojan-tunguz-726b28e601e)
 
-In the spirit of this advice, you will load and split your data, do some EDA, train a non-deep learning model, and train a deep learning model.
+In the spirit of this advice, you will load and split eyour data, do some EDA, train a non-deep learning model, and train a deep learning model.
 Finally, you will write a report describing your model selection process and performance on your test dataset.

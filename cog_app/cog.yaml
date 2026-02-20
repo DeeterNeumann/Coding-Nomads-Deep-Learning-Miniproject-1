@@ -1,0 +1,8 @@
+build:
+  python_version: "3.11"
+  python_packages:
+    - numpy
+    - scikit-learn
+    - joblib
+    - cog
+predict: "predict.py:Predictor"

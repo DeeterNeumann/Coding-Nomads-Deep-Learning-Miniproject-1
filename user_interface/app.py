@@ -51,3 +51,12 @@ demo = gr.Interface(
 if __name__ == "__main__":
     demo.launch(share=True)
 
+
+# streamlit frontend
+# fastapi backend
+# connect them
+
+# huggingface spaces
+
+# loaded model in eval mode
+
